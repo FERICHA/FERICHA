@@ -1,135 +1,64 @@
-<h1 align="center">Houssam Fericha</h1>
-<h3 align="center">Full Stack Software Developer</h3>
-
 <p align="center">
-  <a href="mailto:hossamefricha5@gmail.com">hossamefricha5@gmail.com</a> •
-  Casablanca, Morocco •
-  <a href="https://www.linkedin.com/in/houssam-fericha-95a26128b">LinkedIn</a>
+  <img width="100%" alt="Houssam Fericha — Full-Stack Developer" src="profile-assets/header.svg" />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/houssam-fericha-95a26128b"><img alt="LinkedIn" src="profile-assets/linkedin.svg" /></a>
+  <a href="mailto:hossamefricha5@gmail.com"><img alt="Email me" src="profile-assets/email.svg" /></a>
+  <img alt="Casablanca, Morocco" src="profile-assets/location.svg" />
+</p>
 
-## Professional Summary
+<p align="center">I build SaaS products and online stores, from responsive interfaces and backend services to Docker deployments.</p>
 
-Full Stack Software Developer with a strong academic background in **Computer Science** and hands-on experience in **designing, developing, and deploying scalable web and SaaS applications**.  
-Proficient across the full development lifecycle, from **UI/UX implementation** to **robust backend architectures** and **containerized deployments**.  
-Experienced in **Agile environments**, professional agencies, and enterprise internships, with a strong focus on code quality, performance, and maintainability.
+## ⚡ Tech stack
 
----
+**Frontend**
 
-## Education
+<img alt="React, Next.js, Angular, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap" src="profile-assets/frontend.svg" />
 
-**Bachelor’s Degree in Computer Science (Software Development)**  
-*MundiaPolis University* — 2024–2025
+**Backend**
 
-**Specialized Technician Diploma in Full Stack Web Development**  
-*Institut Spécialisé de Gestion et d’Informatique, Casablanca* — 2021–2023
+<img alt="Laravel, PHP, Node.js, Express, Spring Boot, Java, Python, .NET" src="profile-assets/backend.svg" />
 
-**Baccalaureate in Physics & Chemistry**  
-*Al Ahrar 3 High School, Casablanca* — 2020–2021
+**Databases, cloud & tools**
 
----
+<img alt="MySQL, MongoDB, Docker, Azure, Git, GitHub, GitLab, WordPress" src="profile-assets/tools.svg" />
 
-## Professional Experience
+## 🚀 Featured project
 
-### Full Stack Developer — **DOPED CLUB Agency**  
-*Internship | Apr 2025 – Jul 2025*
+### Doped Manager
 
-- Designed and developed a complete **SaaS platform (Doped Manager)** for budget, stock, and absence management
-- Implemented containerized deployments using **Docker**
-- Managed version control with **GitHub**
-- Worked within an **Agile workflow**, using **Jira** for task and sprint management
+![SaaS](profile-assets/saas.svg)
+![Full stack](profile-assets/full-stack.svg)
+![Docker](profile-assets/docker.svg)
 
----
+I designed and built a platform for DOPED CLUB Agency that brings **budget management**, **inventory tracking**, and **staff absences** into one application. I implemented the interface and backend logic, then packaged the application with Docker for deployment.
 
-### Software Engineering Intern — **INVOLYS**  
-*Jun 2024 – Jul 2024*
+## 💼 Experience
 
-- Intensive professional training in **.NET and Angular**
-- Contributed to real-world enterprise applications
-- Gained exposure to enterprise architecture and development standards
+| Company | Role | Dates |
+| :--- | :--- | :--- |
+| **DOPED CLUB Agency** | Full-Stack Developer Intern · Doped Manager | Apr – Jul 2025 |
+| **INVOLYS** | Software Engineering Intern · .NET & Angular | Jun – Jul 2024 |
+| **BEOM Agency** | Full-Stack Developer · E-commerce & SaaS | Oct 2023 – Mar 2024 |
 
----
+<details>
+<summary><strong>🎓 Education, certifications &amp; languages</strong></summary>
 
-### Full Stack Developer — **BEOM Agency**  
-*Oct 2023 – Mar 2024*
+- **Bachelor’s in Computer Science**, Software Development · MundiaPolis University, 2025
+- **Specialized Technician Diploma in Full Stack Web Development** · Institut Spécialisé de Gestion et d’Informatique, Casablanca, 2023
+- **AWS Academy Graduate – Cloud Foundations** · Amazon Web Services, 2025
+- **Honoris 21st Century Soft Skills Certificate** · Honoris Online Academy, 2025
 
-- Developed showcase websites, e-commerce platforms, and SaaS solutions
-- Built modern, responsive, and user-focused interfaces
-- Deployed applications using **cPanel, hPanel, and Docker**
-- Collaborated closely with designers and developers in an Agile team
+Arabic (native) · French (proficient) · English (proficient)
 
----
-
-## Technical Skills
-
-### Frontend Development
-- HTML, CSS, JavaScript  
-- React.js, Next.js  
-- Bootstrap, Tailwind CSS
-
-### Backend Development
-- PHP, Node.js, Java, Python  
-- Laravel, Spring Boot, Express.js  
-
-### Databases
-- MySQL  
-- MongoDB  
-
-### DevOps & Cloud
-- Docker  
-- Git, GitHub, GitLab  
-- Microsoft Azure  
-- CI/CD fundamentals  
-
-### CMS
-- WordPress  
-
-### Project Management
-- Agile / Scrum  
-- Jira Software  
-- GANTT
-
----
-
-## Core Competencies
-
-- Full stack application development
-- SaaS architecture and deployment
-- Clean code and maintainable systems
-- UI/UX implementation
-- Team collaboration and communication
-- Time management and deadline-driven delivery
-
----
-
-## Certifications
-
-- **AWS Academy Graduate – Cloud Foundations**  
-  Amazon Web Services — March 2025
-
-- **Honoris 21st Century Soft Skills Certificate**  
-  Honoris Online Academy — June 2025
-
----
-
-## Languages
-
-- Arabic — Native  
-- French — Proficient  
-- English — Proficient  
-
----
-
-## GitHub Focus
-
-- Scalable web applications and SaaS platforms  
-- Modern JavaScript frameworks  
-- Backend APIs and system design  
-- Clean architecture and best practices  
-
----
+</details>
 
 <p align="center">
-  <em>Open to internships, freelance projects, and full-time opportunities.</em>
+  <br />
+  Open to <strong>full-time roles</strong>, <strong>freelance projects</strong>, and internships.<br />
+  <a href="mailto:hossamefricha5@gmail.com">hossamefricha5@gmail.com</a>
 </p>
+
+<img width="100%" alt="" src="profile-assets/footer.svg" />
+
